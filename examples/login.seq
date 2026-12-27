@@ -1,0 +1,11 @@
+title: Signing in
+participant web as Browser
+participant api as API
+participant db as User DB
+
+web -> api: POST /login
+api -> db: find user by name
+db --> api: user row
+api -> api: check password hash
+note over api, db: The password itself is never stored
+api --> web: 200 + session cookie

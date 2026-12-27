@@ -1,0 +1,10 @@
+{
+  "name": "seq-sketch",
+  "version": "1.0.0",
+  "description": "Turn a few lines of text into a sequence diagram drawn with plain characters",
+  "bin": { "seq-sketch": "bin/seq-sketch.js" },
+  "main": "src/index.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18.3" },
+  "license": "MIT"
+}
